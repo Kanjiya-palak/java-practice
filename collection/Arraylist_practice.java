@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 
-public class first {
+public class Arraylist_practice{
     public static void main(String args[])
     {
         ArrayList<Integer> al = new ArrayList<>();
